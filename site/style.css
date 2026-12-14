@@ -23,11 +23,11 @@ body {
   box-shadow: 0 20px 50px rgb(0 0 0 / 0.25);
 }
 
-.wave {
+.spin {
   display: inline-block;
   font-size: 3.5rem;
-  transform-origin: 70% 70%;
-  animation: wave 1.8s ease-in-out infinite;
+  line-height: 1;
+  animation: spin 2s linear infinite;
 }
 
 h1 {
@@ -58,12 +58,10 @@ button:hover {
   transform: translateY(-2px);
 }
 
-@keyframes wave {
-  0%, 60%, 100% { transform: rotate(0deg); }
-  10%, 30% { transform: rotate(16deg); }
-  20%, 40% { transform: rotate(-8deg); }
+@keyframes spin {
+  to { transform: rotate(360deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .wave { animation: none; }
+  .spin { animation: none; }
 }
